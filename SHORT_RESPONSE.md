@@ -12,6 +12,8 @@ Functions like `fetch()` are "asynchronous". Explain what that means and why it 
 
 **Your Answer:**
 
+Asynchronous means it runs in the background in a way... think about it this way JavaScript is a thread, when we run asynchronous code like fetch another thread splits from main and runs parallel and hopefully at some point meets back up with main.
+
 
 ## Question 2: GET vs. POST
 
@@ -19,10 +21,13 @@ What is the difference between a `GET` request and a `POST` request? Provide exa
 
 **Your Answer:**
 
+Well think about social media your feed is likely the result of a GET fetch request where we request information to be read, whereas when you post something on social media you request to give information or contribute to data somewhere on some remote server.
 
 ## Question 3: What is Vite and Why Use It?
 
 What is Vite? What problem does it solve? And are there alternatives?
 
 **Your Answer:**
+
+Vite allows us to live test and play around with it provides a development server for us to use while we code optimizing our code for ease in development as well as deployment. Some alternatives I've heard of include parcel roll-up and webpack.
 
