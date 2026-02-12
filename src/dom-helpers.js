@@ -2,6 +2,7 @@
 const dynamic = document.getElementById('products-list')
 const errorMessage = document.querySelector('#error-message');
 const details = document.getElementById('product-details')
+const cnt = document.getElementById('product-count')
 const fallback = [dynamic.innerHTML, details.innerHTML]
 
 export const renderProducts = (products) => {
@@ -19,6 +20,7 @@ export const renderProducts = (products) => {
     catch {
         dynamic.innerHTML = fallback[0]
     }
+    cnt.innerHTML=products.length||0
 };
 
 

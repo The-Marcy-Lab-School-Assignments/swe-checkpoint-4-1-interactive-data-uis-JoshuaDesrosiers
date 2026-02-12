@@ -22,4 +22,5 @@ document.getElementById('search-form').addEventListener('submit', async (e) => {
     }
     console.log(e.target.elements.query.value)
     renderProducts(data)
+    e.target.reset()
 })
